@@ -1,0 +1,12 @@
+# Runtime data — never commit
+/data/*.sqlite
+/data/*.sqlite3
+/data/first-login.txt
+/data/*.json
+/data/rate-*
+/uploads/*
+!/uploads/.htaccess
+!/uploads/index.html
+/inc/config.local.php
+*.log
+.DS_Store

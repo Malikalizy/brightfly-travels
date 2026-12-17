@@ -1,0 +1,74 @@
+# BrightFly Travel — Apache / LiteSpeed rules
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Never route real files or folders through the front controller
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Friendly admin URLs: /admin/leads -> /admin/leads.php
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^admin/([a-z0-9_-]+)/?$ admin/$1.php [L,QSA]
+
+  # Everything else is handled by index.php
+  RewriteRule ^ index.php [L]
+</IfModule>
+
+# Block direct access to application internals
+RedirectMatch 404 ^/(inc|data|partials|views)/.*$
+
+# Block repository metadata left behind by git deployment
+RedirectMatch 404 ^/\.git(/|$)
+RedirectMatch 404 ^/\.github(/|$)
+
+# Block hidden files (.git, .env, backups)
+<FilesMatch "^\.">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+<FilesMatch "\.(sqlite|sqlite3|db|log|json|md|bak|sql|ini)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</FilesMatch>
+
+# Sensible security headers (PHP also sends these; harmless duplication)
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json image/svg+xml
+</IfModule>
+
+# Caching for static assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType font/woff2 "access plus 30 days"
+</IfModule>
+
+# Upload limits (PHP values may be capped by the host)
+<IfModule mod_php.c>
+  php_value upload_max_filesize 8M
+  php_value post_max_size 10M
+</IfModule>
