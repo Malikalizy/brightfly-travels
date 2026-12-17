@@ -60,7 +60,6 @@
       <?php if (bf_setting('instagram')): ?>
         <a href="<?= e(bf_setting('instagram')) ?>" target="_blank" rel="noopener">Instagram</a>
       <?php endif; ?>
-      <a href="<?= e(bf_url('signup')) ?>">Create an account</a>
       <a href="<?= e(bf_url('admin/')) ?>" class="footer-staff">Staff login</a>
     </div>
   </div>

@@ -1227,7 +1227,6 @@ p { margin: 0 0 1rem; }
 
 @media (max-width: 880px) {
   .topbar-right { display: none; }
-  .nav-signup { display: none; }
   .nav-quote { display: none; }
   .nav-toggle { display: block; }
 

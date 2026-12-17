@@ -58,7 +58,6 @@ $navItems = [
     </nav>
 
     <div class="nav-actions">
-      <a class="btn btn-quiet nav-signup" href="<?= e(bf_url('signup')) ?>">Sign up</a>
       <a class="btn btn-gold nav-quote" href="<?= e(bf_url('quote')) ?>">Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>

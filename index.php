@@ -15,7 +15,12 @@ if ($page === '') {
     $page = 'home';
 }
 
-$allowed = ['home', 'packages', 'cruises', 'flights', 'offers', 'quote', 'contact', 'signup', 'thank-you', 'terms'];
+if ($page === 'signup') {
+    header('Location: ' . bf_url('quote'), true, 301);
+    exit;
+}
+
+$allowed = ['home', 'packages', 'cruises', 'flights', 'offers', 'quote', 'contact', 'thank-you', 'terms'];
 if (!in_array($page, $allowed, true)) {
     http_response_code(404);
     $page = '404';

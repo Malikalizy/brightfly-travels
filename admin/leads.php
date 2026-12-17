@@ -202,7 +202,7 @@ require __DIR__ . '/partials/shell-top.php';
       <?php if ($total === 0): ?>
         <h3>No signups yet</h3>
         <p>Every signup and quote request from the website lands here and in your Google Sheet.</p>
-        <a class="btn btn-gold btn-sm" href="<?= e(bf_url('signup')) ?>" target="_blank" rel="noopener">Open the signup form</a>
+        <a class="btn btn-gold btn-sm" href="<?= e(bf_url('quote')) ?>" target="_blank" rel="noopener">Open the quote form</a>
       <?php else: ?>
         <h3>No leads match that filter</h3>
         <p>Try clearing the search or widening the type and status filters.</p>
