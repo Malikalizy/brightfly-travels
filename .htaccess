@@ -37,7 +37,7 @@ RedirectMatch 404 ^/\.github(/|$)
   </IfModule>
 </FilesMatch>
 
-<FilesMatch "\.(sqlite|sqlite3|db|log|json|md|bak|sql|ini)$">
+<FilesMatch "\.(sqlite|sqlite3|db|log|json|md|bak|sql|ini|zip|tar|gz|tgz|rar|7z)$">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
