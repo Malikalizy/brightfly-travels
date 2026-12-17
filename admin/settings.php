@@ -121,6 +121,10 @@ $s = bf_settings(true);
 $mode = $s['sheet_mode'] ?? 'off';
 $sa = bf_sa_credentials();
 $secret = bf_setting('sheet_webhook_secret');
+if (!$secret) {
+    $secret = bin2hex(random_bytes(8));
+    bf_set_setting('sheet_webhook_secret', $secret);
+}
 $appsScript = <<<JS
 const SECRET = '{$secret}';
 

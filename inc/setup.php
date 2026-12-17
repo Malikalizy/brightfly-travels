@@ -120,6 +120,10 @@ function bf_setup(): void
         }
     }
 
+    // Runs before the content check so an imported database that already holds
+    // settings (but no admin row) still gets a login.
+    bf_ensure_admin();
+
     if ((int) DB::value("SELECT COUNT(*) FROM settings") > 0) {
         return;
     }
@@ -127,31 +131,35 @@ function bf_setup(): void
     bf_seed();
 }
 
+function bf_ensure_admin(): void
+{
+    if (DB::one("SELECT id FROM admins LIMIT 1")) {
+        return;
+    }
+
+    $b = bf_config('bootstrap_admin');
+    $password = (string) ($b['password'] ?? '');
+    $generated = $password === '';
+    if ($generated) {
+        $password = bf_random_password();
+    }
+    DB::insert('admins', [
+        'username' => $b['username'],
+        'password_hash' => password_hash($password, PASSWORD_DEFAULT),
+        'name' => $b['name'],
+        'must_change_password' => 1,
+        'created_at' => bf_now(),
+    ]);
+    if ($generated) {
+        $file = bf_config('data_dir') . '/first-login.txt';
+        @file_put_contents($file, "username: {$b['username']}\npassword: {$password}\n\nSign in at /admin/, change the password, then delete this file.\n");
+        @chmod($file, 0600);
+    }
+}
+
 function bf_seed(): void
 {
     $now = bf_now();
-
-    $admin = DB::one("SELECT id FROM admins LIMIT 1");
-    if (!$admin) {
-        $b = bf_config('bootstrap_admin');
-        $password = (string) ($b['password'] ?? '');
-        $generated = $password === '';
-        if ($generated) {
-            $password = bf_random_password();
-        }
-        DB::insert('admins', [
-            'username' => $b['username'],
-            'password_hash' => password_hash($password, PASSWORD_DEFAULT),
-            'name' => $b['name'],
-            'must_change_password' => 1,
-            'created_at' => $now,
-        ]);
-        if ($generated) {
-            $file = bf_config('data_dir') . '/first-login.txt';
-            @file_put_contents($file, "username: {$b['username']}\npassword: {$password}\n\nSign in at /admin/, change the password, then delete this file.\n");
-            @chmod($file, 0600);
-        }
-    }
 
     $defaults = [
         'site_name' => 'Australia Brightfly Travel',

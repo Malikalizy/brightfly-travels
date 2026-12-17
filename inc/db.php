@@ -20,7 +20,10 @@ final class DB
         $cfg = self::$config['db'] ?? [];
         $driver = $cfg['driver'] ?? 'sqlite';
 
-        if ($driver === 'mysql' && extension_loaded('pdo_mysql')) {
+        if ($driver === 'mysql') {
+            if (!extension_loaded('pdo_mysql')) {
+                throw new RuntimeException('db.driver is "mysql" but the pdo_mysql extension is not enabled on this server.');
+            }
             $m = $cfg['mysql'];
             $dsn = sprintf('mysql:host=%s;port=%d;dbname=%s;charset=utf8mb4', $m['host'], $m['port'], $m['name']);
             $pdo = new PDO($dsn, $m['user'], $m['pass'], [
