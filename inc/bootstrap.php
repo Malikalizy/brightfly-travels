@@ -24,8 +24,22 @@ if (session_status() !== PHP_SESSION_ACTIVE) {
     session_start();
 }
 
-DB::boot(bf_config());
-bf_setup();
+try {
+    DB::boot(bf_config());
+    bf_setup();
+} catch (Throwable $e) {
+    error_log('[brightfly] database unavailable: ' . $e->getMessage());
+    http_response_code(503);
+    header('Content-Type: text/html; charset=utf-8');
+    echo '<!doctype html><meta charset="utf-8"><title>Database unavailable</title>'
+        . '<div style="font:16px/1.7 system-ui,sans-serif;max-width:34rem;margin:12vh auto;padding:0 1.5rem">'
+        . '<h1 style="font-size:1.35rem;margin:0 0 .75rem">Database unavailable</h1>'
+        . '<p>The site cannot reach its database. Check <code>inc/config.local.php</code>: '
+        . 'Hostinger prefixes the database name and user with your account number, '
+        . 'for example <code>u123456789_brightfly</code>.</p>'
+        . '<p style="color:#666">The full error was written to the server error log.</p></div>';
+    exit;
+}
 
 if (!headers_sent()) {
     header('X-Content-Type-Options: nosniff');
