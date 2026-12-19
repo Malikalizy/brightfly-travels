@@ -15,7 +15,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v=1797544915">
 <script>document.documentElement.classList.add('js');</script>
-<meta name="robots" content="noindex, nofollow">
 </head>
 <body class="page-thank-you">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -146,22 +145,8 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="/assets/js/site.js?v=1797543964" defer></script>
 
-<script>
-(function () {
-  document.querySelectorAll('form').forEach(function (f) {
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var old = f.querySelector('.preview-note');
-      if (old) { old.remove(); }
-      var n = document.createElement('p');
-      n.className = 'preview-note';
-      n.style.cssText = 'margin:1rem 0 0;padding:.85rem 1rem;border-radius:12px;background:#FFF4DC;color:#7a5a12;font-size:.9rem;line-height:1.5';
-      n.textContent = 'This is a design preview. Form submissions are switched off here — send enquiries through the live site.';
-      f.appendChild(n);
-      n.scrollIntoView({block: 'center', behavior: 'smooth'});
-    });
-  });
-})();
-</script>
+
+<script src="/assets/js/config.js"></script>
+<script src="/assets/js/lead-form.js"></script>
 </body>
 </html>
