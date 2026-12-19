@@ -1,0 +1,2 @@
+/signup  /quote  301
+/admin/*  https://brightflytravels.com/admin/:splat  302

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a quote — Australia Brightfly Travel</title>
+<meta name="description" content="Tell us about your trip and we will send a clear price within one business day.">
+<link rel="icon" href="/assets/img/logo.png?v=1797543964">
+<meta property="og:title" content="Get a quote — Australia Brightfly Travel">
+<meta property="og:description" content="Tell us about your trip and we will send a clear price within one business day.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/assets/img/beach.jpg?v=1797543964">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css?v=1797544915">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="page-quote">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-item"><span class="dot"></span>Friendly travel help from Australia</span>
+    <span class="topbar-item topbar-right">Open Monday to SAT · 9am to 6pm</span>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-inner">
+    <a class="brand" href="/" aria-label="Australia Brightfly Travel home">
+      <img class="brand-logo" src="/assets/img/logo.png?v=1797543964" alt="Australia Brightfly Travel logo" width="52" height="52">
+      <span class="brand-name">Australia Brightfly <em>Travel</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+              <a class="nav-link" href="/">
+          <span>Home</span>
+        </a>
+              <a class="nav-link" href="/packages">
+          <span>Packages</span>
+        </a>
+              <a class="nav-link" href="/cruises">
+          <span>Cruises</span>
+        </a>
+              <a class="nav-link" href="/flights">
+          <span>Flights</span>
+        </a>
+              <a class="nav-link" href="/offers">
+          <span>Offers</span>
+        </a>
+              <a class="nav-link" href="/contact">
+          <span>Contact</span>
+        </a>
+            <a class="btn btn-gold nav-cta-mobile" href="/quote">Get a quote</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-gold nav-quote" href="/quote">Get a quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim" hidden></div>
+<main id="main">
+
+<section class="page-hero page-hero-compact">
+  <div class="page-hero-media"><img src="/assets/img/mountain.jpg?v=1797543964" alt="" aria-hidden="true"></div>
+  <div class="container page-hero-inner">
+    <p class="eyebrow">Tell us about your trip</p>
+    <h1>A clear price, <em>without the runaround</em></h1>
+    <p class="page-hero-sub">Two minutes now saves hours of searching. A real planner replies within one business day.</p>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container form-layout">
+    <div class="form-card">
+      
+      <form id="leadForm" class="lead-form" action="/api/signup.php" method="post" novalidate>
+        <input type="hidden" name="csrf" value="515f040d142d81cea669f18bbadb3639ad873ef6b7545f4e19a338800b2a9153">        <input type="hidden" name="type" value="quote">
+        <input type="hidden" name="form_started" value="1797716174">
+        <div class="hp-field" aria-hidden="true">
+          <label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label>
+        </div>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>Full name <em>*</em></span>
+            <input type="text" name="name" required autocomplete="name" placeholder="e.g. Sarah Khan">
+          </label>
+          <label class="field">
+            <span>Email <em>*</em></span>
+            <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+          </label>
+          <label class="field">
+            <span>Phone <em>*</em></span>
+            <input type="tel" name="phone" required autocomplete="tel" placeholder="04xx xxx xxx">
+          </label>
+          <label class="field">
+            <span>City</span>
+            <input type="text" name="city" autocomplete="address-level2" placeholder="Sydney">
+          </label>
+        </div>
+
+        <div class="field-grid">
+          <label class="field">
+            <span>Trip type</span>
+            <select name="trip_type">
+              <option value="Holiday Package" selected>Holiday package</option>
+              <option value="Cruise">Cruise</option>
+              <option value="Flight Only">Flight only</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Destination</span>
+            <select name="destination">
+              <option value="">Not sure yet</option>
+                              <option value="Baku, Azerbaijan">Baku, Azerbaijan</option>
+                              <option value="Bali, Indonesia">Bali, Indonesia</option>
+                              <option value="Dubai, UAE">Dubai, UAE</option>
+                              <option value="Fiji">Fiji</option>
+                              <option value="Japan">Japan</option>
+                              <option value="Malaysia">Malaysia</option>
+                              <option value="Maldives">Maldives</option>
+                              <option value="New Zealand">New Zealand</option>
+                              <option value="Singapore">Singapore</option>
+                              <option value="Thailand">Thailand</option>
+                              <option value="Turkey">Turkey</option>
+                              <option value="Vietnam">Vietnam</option>
+                            <option value="Somewhere else">Somewhere else</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Travel date</span>
+            <input type="date" name="travel_date" min="2026-12-20" value="">
+          </label>
+          <label class="field">
+            <span>Travellers</span>
+            <input type="number" name="travellers" min="1" max="30" value="2" inputmode="numeric">
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Budget per person</span>
+          <select name="budget">
+            <option value="Under $1,000">Under $1,000</option>
+            <option value="$1,000 – $2,000" selected>$1,000 – $2,000</option>
+            <option value="$2,000 – $3,500">$2,000 – $3,500</option>
+            <option value="$3,500+">$3,500+</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Anything else we should know?</span>
+          <textarea name="message" rows="4" placeholder="Dates that are flexible, resorts you like, special occasions, questions about visas…"></textarea>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" name="consent" value="1" required>
+          <span>I agree to be contacted about this enquiry and accept the privacy terms.</span>
+        </label>
+
+        <button class="btn btn-gold btn-lg btn-block" type="submit" data-submit>
+          Send my request
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-note">Fields marked <em>*</em> are required. We never share your details.</p>
+        <div class="form-alert" data-alert hidden></div>
+      </form>
+    </div>
+
+    <aside class="form-aside">
+      <div class="aside-card">
+        <h2>Why request a quote?</h2>
+        <ul class="check-list">
+          <li>We compare options for your exact dates</li>
+          <li>One price covering flights, hotel and transfers</li>
+          <li>You speak with a real person</li>
+          <li>No pressure and no booking fees</li>
+        </ul>
+      </div>
+      <div class="aside-card aside-card-cream">
+        <h3>Prefer to talk?</h3>
+        <a class="aside-contact" href="tel:+61000000000">+61 000 000 000</a>
+        <a class="aside-contact" href="mailto:info@brightfly.com">info@brightfly.com</a>
+        <p class="aside-muted">Mon–Fri 9am – 6pm<br>Sat 9am – 6pm</p>
+        <p class="aside-muted">We aim to reply within 24 hours.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <p class="eyebrow eyebrow-light">Ready when you are</p>
+      <h2>Tell us where you want to go.<br><em>We will make it simple.</em></h2>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-gold btn-lg" href="/quote">Request a quote</a>
+      <a class="btn btn-outline-light btn-lg" href="tel:+61000000000">Call +61 000 000 000</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,48 C240,96 420,0 720,32 C1010,63 1200,96 1440,40 L1440,90 L0,90 Z" fill="currentColor"/></svg>
+  </div>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/assets/img/logo.png?v=1797543964" alt="Australia Brightfly Travel logo" width="64" height="64">
+      <p>Australia Brightfly Travel helps you find great holidays, cruises and flights from Australia.</p>
+      <div class="footer-details">
+        <strong>Australia Brightfly Travel</strong>
+        <span>New South Wales, Australia</span>
+        <span>ABN: 36 620 122 956</span>        <span>ACN: 620 122 956</span>        <span>Operating since 2017</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Explore</h3>
+      <a href="/packages">Holiday packages</a>
+      <a href="/cruises">Cruises</a>
+      <a href="/flights">Flight deals</a>
+      <a href="/offers">Current offers</a>
+      <a href="/quote">Get a quote</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <a href="mailto:info@brightfly.com">info@brightfly.com</a>
+      <a href="tel:+61000000000">+61 000 000 000</a>
+              <a href="https://wa.me/61000000000" target="_blank" rel="noopener">WhatsApp us</a>
+            <span class="footer-muted">Mon–Fri 9am – 6pm</span>
+      <span class="footer-muted">Sat 9am – 6pm</span>
+      <span class="footer-muted">Sun Closed</span>
+    </div>
+
+    <div class="footer-col">
+      <h3>Follow</h3>
+              <a href="https://www.facebook.com/profile.php?id=61597924552098" target="_blank" rel="noopener">Facebook</a>
+                  <a href="https://brightflytravels.com/admin/" class="footer-staff">Staff login</a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 Australia Brightfly Travel. All rights reserved.</span>
+          <span>Prices are per person unless stated and subject to availability.</span>
+      </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/js/site.js?v=1797543964" defer></script>
+
+<script>
+(function () {
+  document.querySelectorAll('form').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var old = f.querySelector('.preview-note');
+      if (old) { old.remove(); }
+      var n = document.createElement('p');
+      n.className = 'preview-note';
+      n.style.cssText = 'margin:1rem 0 0;padding:.85rem 1rem;border-radius:12px;background:#FFF4DC;color:#7a5a12;font-size:.9rem;line-height:1.5';
+      n.textContent = 'This is a design preview. Form submissions are switched off here — send enquiries through the live site.';
+      f.appendChild(n);
+      n.scrollIntoView({block: 'center', behavior: 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

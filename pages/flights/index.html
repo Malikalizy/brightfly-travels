@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find your destination — Australia Brightfly Travel</title>
+<meta name="description" content="Explore destinations from Australia with Qantas, Virgin Australia and Jetstar Airways. Request a personalised flight quote.">
+<link rel="icon" href="/assets/img/logo.png?v=1797543964">
+<meta property="og:title" content="Find your destination — Australia Brightfly Travel">
+<meta property="og:description" content="Explore destinations from Australia with Qantas, Virgin Australia and Jetstar Airways. Request a personalised flight quote.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/assets/img/beach.jpg?v=1797543964">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css?v=1797544915">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="page-flights">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-item"><span class="dot"></span>Friendly travel help from Australia</span>
+    <span class="topbar-item topbar-right">Open Monday to SAT · 9am to 6pm</span>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-inner">
+    <a class="brand" href="/" aria-label="Australia Brightfly Travel home">
+      <img class="brand-logo" src="/assets/img/logo.png?v=1797543964" alt="Australia Brightfly Travel logo" width="52" height="52">
+      <span class="brand-name">Australia Brightfly <em>Travel</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+              <a class="nav-link" href="/">
+          <span>Home</span>
+        </a>
+              <a class="nav-link" href="/packages">
+          <span>Packages</span>
+        </a>
+              <a class="nav-link" href="/cruises">
+          <span>Cruises</span>
+        </a>
+              <a class="nav-link is-active" href="/flights" aria-current="page">
+          <span>Flights</span>
+        </a>
+              <a class="nav-link" href="/offers">
+          <span>Offers</span>
+        </a>
+              <a class="nav-link" href="/contact">
+          <span>Contact</span>
+        </a>
+            <a class="btn btn-gold nav-cta-mobile" href="/flights#flight-search">Get a quote</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-gold nav-quote" href="/flights#flight-search">Get a quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim" hidden></div>
+<main id="main">
+<link rel="stylesheet" href="/assets/css/flights.css?v=1797621209">
+<section class="page-hero page-hero-sky flight-hero">
+  <div class="page-hero-media"><img src="/assets/img/flights.jpg?v=1797543964" alt="" width="1600" height="900"></div>
+  <div class="container page-hero-inner">
+    <p class="eyebrow">Australia to somewhere extraordinary</p>
+    <h1>Your next journey<br>starts <em>right here.</em></h1>
+    <p class="page-hero-sub">Choose your destination. Find your airline. Let our travel team take care of the details.</p>
+    <p class="flight-brands">Qantas <span>·</span> Virgin Australia <span>·</span> Jetstar Airways</p>
+  </div>
+</section>
+<section class="section-tight flight-search-section" aria-labelledby="flight-search-title">
+ <div class="container">
+  <div class="form-card flight-search" id="flight-search">
+   <div class="flight-search-heading"><div><p class="eyebrow">Find your way</p><h2 id="flight-search-title">Where would you like to go?</h2></div><span class="flight-origin-tag">Departing Australia</span></div>
+      <form action="/flight-quote" method="get" id="flightSearch">
+    <div class="flight-selector-grid">
+     <label class="field"><span>1. From</span><input name="origin" value="Australia" readonly aria-describedby="origin-help"><small id="origin-help">Australia-origin journeys only</small></label>
+     <label class="field"><span>2. To where?</span><select name="destination" id="flightDestination" required aria-describedby="route-help"><option value="">Choose a destination</option>
+      <optgroup label="Australia">      <option value="ADL">Adelaide — Adelaide Airport (ADL)</option>
+            <option value="ASP">Alice Springs — Alice Springs Airport (ASP)</option>
+            <option value="BNK">Ballina / Byron Bay — Ballina Byron Gateway (BNK)</option>
+            <option value="BNE">Brisbane — Brisbane Airport (BNE)</option>
+            <option value="BME">Broome — Broome International (BME)</option>
+            <option value="BQB">Busselton / Margaret River — Busselton Margaret River Airport (BQB)</option>
+            <option value="CNS">Cairns — Cairns Airport (CNS)</option>
+            <option value="CBR">Canberra — Canberra Airport (CBR)</option>
+            <option value="DRW">Darwin — Darwin International (DRW)</option>
+            <option value="EMD">Emerald — Emerald Airport (EMD)</option>
+            <option value="GET">Geraldton — Geraldton Airport (GET)</option>
+            <option value="GLT">Gladstone — Gladstone Airport (GLT)</option>
+            <option value="OOL">Gold Coast — Gold Coast Airport (OOL)</option>
+            <option value="HTI">Hamilton Island — Great Barrier Reef Airport (HTI)</option>
+            <option value="HVB">Hervey Bay — Hervey Bay Airport (HVB)</option>
+            <option value="HBA">Hobart — Hobart Airport (HBA)</option>
+            <option value="KGI">Kalgoorlie — Kalgoorlie-Boulder Airport (KGI)</option>
+            <option value="KTA">Karratha — Karratha Airport (KTA)</option>
+            <option value="KNX">Kununurra — East Kimberley Regional (KNX)</option>
+            <option value="LST">Launceston — Launceston Airport (LST)</option>
+            <option value="MKY">Mackay — Mackay Airport (MKY)</option>
+            <option value="AVV">Melbourne / Avalon — Avalon Airport (AVV)</option>
+            <option value="MEL">Melbourne — Melbourne Airport (Tullamarine) (MEL)</option>
+            <option value="ISA">Mount Isa — Mount Isa Airport (ISA)</option>
+            <option value="NTL">Newcastle — Newcastle Airport (NTL)</option>
+            <option value="ZNE">Newman — Newman Airport (ZNE)</option>
+            <option value="PER">Perth — Perth Airport (PER)</option>
+            <option value="PHE">Port Hedland — Port Hedland International (PHE)</option>
+            <option value="ROK">Rockhampton — Rockhampton Airport (ROK)</option>
+            <option value="MCY">Sunshine Coast — Sunshine Coast Airport (MCY)</option>
+            <option value="SYD">Sydney — Sydney Kingsford Smith (SYD)</option>
+            <option value="TSV">Townsville — Townsville Airport (TSV)</option>
+            <option value="AYQ">Uluru — Ayers Rock Airport (AYQ)</option>
+            <option value="WSI">Western Sydney — Nancy-Bird Walton International (WSI)</option>
+            <option value="PPP">Whitsunday Coast / Proserpine — Whitsunday Coast Airport (PPP)</option>
+      </optgroup><optgroup label="Canada">      <option value="YVR">Vancouver — Vancouver International (YVR)</option>
+      </optgroup><optgroup label="Chile">      <option value="SCL">Santiago — Arturo Merino Benítez International (SCL)</option>
+      </optgroup><optgroup label="Cook Islands">      <option value="RAR">Rarotonga — Rarotonga International (RAR)</option>
+      </optgroup><optgroup label="Fiji">      <option value="NAN">Nadi — Nadi International (NAN)</option>
+      </optgroup><optgroup label="France">      <option value="CDG">Paris — Charles de Gaulle (CDG)</option>
+            <option value="PAR">Paris — all airports (metro code, airport to be confirmed) (PAR)</option>
+      </optgroup><optgroup label="Greece">      <option value="ATH">Athens — Athens International (ATH)</option>
+      </optgroup><optgroup label="Hong Kong">      <option value="HKG">Hong Kong — Hong Kong International (HKG)</option>
+      </optgroup><optgroup label="India">      <option value="BLR">Bengaluru — Kempegowda International (BLR)</option>
+            <option value="DEL">Delhi — Indira Gandhi International (DEL)</option>
+      </optgroup><optgroup label="Indonesia">      <option value="DPS">Bali / Denpasar — I Gusti Ngurah Rai International (DPS)</option>
+            <option value="CGK">Jakarta — Soekarno–Hatta International (CGK)</option>
+      </optgroup><optgroup label="Italy">      <option value="FCO">Rome — Leonardo da Vinci–Fiumicino (FCO)</option>
+            <option value="ROM">Rome — all airports (metro code, airport to be confirmed) (ROM)</option>
+      </optgroup><optgroup label="Japan">      <option value="AKJ">Asahikawa — Asahikawa Airport (AKJ)</option>
+            <option value="FUK">Fukuoka — Fukuoka Airport (FUK)</option>
+            <option value="KOJ">Kagoshima — Kagoshima Airport (KOJ)</option>
+            <option value="KCZ">Kochi — Kochi Ryoma Airport (KCZ)</option>
+            <option value="KMJ">Kumamoto — Aso Kumamoto Airport (KMJ)</option>
+            <option value="MYJ">Matsuyama — Matsuyama Airport (MYJ)</option>
+            <option value="KMI">Miyazaki — Miyazaki Airport (KMI)</option>
+            <option value="NGS">Nagasaki — Nagasaki Airport (NGS)</option>
+            <option value="NGO">Nagoya — Chubu Centrair International (NGO)</option>
+            <option value="OIT">Oita — Oita Airport (OIT)</option>
+            <option value="OKA">Okinawa / Naha — Naha Airport (OKA)</option>
+            <option value="KIX">Osaka — Kansai International (KIX)</option>
+            <option value="CTS">Sapporo — New Chitose (CTS)</option>
+            <option value="TAK">Takamatsu — Takamatsu Airport (TAK)</option>
+            <option value="HND">Tokyo — Haneda (HND)</option>
+            <option value="NRT">Tokyo — Narita International (NRT)</option>
+      </optgroup><optgroup label="Mainland China">      <option value="PVG">Shanghai — Pudong International (PVG)</option>
+      </optgroup><optgroup label="New Caledonia">      <option value="NOU">Nouméa — La Tontouta International (NOU)</option>
+      </optgroup><optgroup label="New Zealand">      <option value="AKL">Auckland — Auckland Airport (AKL)</option>
+            <option value="CHC">Christchurch — Christchurch Airport (CHC)</option>
+            <option value="DUD">Dunedin — Dunedin Airport (DUD)</option>
+            <option value="HLZ">Hamilton — Hamilton Airport (HLZ)</option>
+            <option value="ZQN">Queenstown — Queenstown Airport (ZQN)</option>
+            <option value="WLG">Wellington — Wellington Airport (WLG)</option>
+      </optgroup><optgroup label="Palau">      <option value="ROR">Koror — Roman Tmetuchl International (ROR)</option>
+      </optgroup><optgroup label="Papua New Guinea">      <option value="POM">Port Moresby — Jacksons International (POM)</option>
+      </optgroup><optgroup label="Philippines">      <option value="CEB">Cebu — Mactan–Cebu International (CEB)</option>
+            <option value="MNL">Manila — Ninoy Aquino International (MNL)</option>
+      </optgroup><optgroup label="Qatar">      <option value="DOH">Doha — Hamad International (DOH)</option>
+      </optgroup><optgroup label="Samoa">      <option value="APW">Apia — Faleolo International (APW)</option>
+      </optgroup><optgroup label="Singapore">      <option value="SIN">Singapore — Changi (SIN)</option>
+      </optgroup><optgroup label="Solomon Islands">      <option value="HIR">Honiara — Honiara International (HIR)</option>
+      </optgroup><optgroup label="South Africa">      <option value="CPT">Cape Town — Cape Town International (CPT)</option>
+            <option value="JNB">Johannesburg — O. R. Tambo International (JNB)</option>
+      </optgroup><optgroup label="South Korea">      <option value="ICN">Seoul — Incheon International (ICN)</option>
+      </optgroup><optgroup label="Sri Lanka">      <option value="CMB">Colombo — Bandaranaike International (CMB)</option>
+      </optgroup><optgroup label="Taiwan">      <option value="KHH">Kaohsiung — Kaohsiung International (KHH)</option>
+            <option value="TPE">Taipei — Taiwan Taoyuan International (TPE)</option>
+      </optgroup><optgroup label="Thailand">      <option value="BKK">Bangkok — Suvarnabhumi (BKK)</option>
+            <option value="HKT">Phuket — Phuket International (HKT)</option>
+      </optgroup><optgroup label="Timor-Leste">      <option value="DIL">Dili — Presidente Nicolau Lobato International (DIL)</option>
+      </optgroup><optgroup label="Tonga">      <option value="TBU">Nukuʻalofa — Fuaʻamotu International (TBU)</option>
+      </optgroup><optgroup label="United Kingdom">      <option value="LHR">London — Heathrow (LHR)</option>
+            <option value="LON">London — all airports (metro code, airport to be confirmed) (LON)</option>
+      </optgroup><optgroup label="United States">      <option value="DFW">Dallas / Fort Worth — Dallas Fort Worth International (DFW)</option>
+            <option value="HNL">Honolulu — Daniel K. Inouye International (HNL)</option>
+            <option value="LAS">Las Vegas — Harry Reid International (LAS)</option>
+            <option value="LAX">Los Angeles — Los Angeles International (LAX)</option>
+            <option value="JFK">New York — John F. Kennedy International (JFK)</option>
+            <option value="SFO">San Francisco — San Francisco International (SFO)</option>
+      </optgroup><optgroup label="Vanuatu">      <option value="VLI">Port Vila — Bauerfield International (VLI)</option>
+      </optgroup><optgroup label="Vietnam">      <option value="SGN">Ho Chi Minh City — Tan Son Nhat International (SGN)</option>
+      </optgroup>     </select><small id="route-help">Cities and airports, grouped by country</small></label>
+     <label class="field"><span>3. Choose airline</span><select id="flightAirline" name="airline" required aria-describedby="flight-route-status"><option value="">Choose an airline</option>
+           </select><small>Matched to your chosen destination</small></label>
+    </div>
+    <div id="flight-route-status" class="flight-route-status" role="status" aria-live="polite">Select a destination to see matching airlines.</div>
+    <div class="flight-search-bottom"><button class="btn btn-gold btn-lg" type="submit" id="flightQuoteButton">Get a quote <span aria-hidden="true">→</span></button><p>Personal service. No booking commitment.<br>We confirm your route and dates before you book.</p></div>
+   </form>
+   <noscript><p>Choose a destination, then <button class="btn btn-outline" type="submit" form="flightSearch" formaction="/flights" formnovalidate>Show matching airlines</button>. Choose your airline after the page reloads, then select Get a quote.</p></noscript>
+  </div>
+  <div class="flight-network-note">
+   <p><strong>A network guide, not a live flight timetable.</strong> Departures depend on your Australian gateway, travel dates and operating schedules. Connections or separate bookings may be needed; some services are seasonal or announced for a future start.</p>
+   <details><summary>About our airline networks</summary><p>Qantas options use only the listed Qantas-operated international network, not the wider oneworld or partner network. Virgin Australia includes domestic and short-haul destinations, Qatar Airways-operated Doha services and connecting partner destinations in Europe. LON, PAR and ROM are metro codes, not individual airports. Jetstar options include extended network destinations: regional Japan and some Asian destinations may require Jetstar Japan or another carrier, rather than a Jetstar Airways-operated flight from Australia. Your quote will confirm the operating carrier, airport, connections and schedule.</p><p>Network reference checked 18 December 2026: <a href="https://www.qantas.com/en-au/where-we-fly/international-flight-routes" target="_blank" rel="noopener">Qantas routes</a> · <a href="https://www.virginaustralia.com/au/en/destinations/" target="_blank" rel="noopener">Virgin Australia destinations</a> · <a href="https://www.jetstar.com/au/en/where-we-fly" target="_blank" rel="noopener">Jetstar destinations</a>.</p></details>
+  </div>
+ </div>
+</section>
+<section class="section-tight" aria-labelledby="flight-inspiration">
+ <div class="container">
+  <div class="section-head"><div><p class="eyebrow">A little inspiration</p><h2 id="flight-inspiration">Make your next stop <em>memorable.</em></h2></div><p>Three countries. So many ways to explore.</p></div>
+  <div class="flight-country-grid">
+      <a class="flight-country" href="/flights?destination=NRT#flight-search" data-flight-destination="NRT"><img src="/assets/img/japan.jpg?v=1797543964" alt="Japan’s Mount Fuji framed by cherry blossoms" width="900" height="600" loading="lazy"><div><p class="eyebrow">Discover</p><h3>Japan</h3><p>Tokyo Narita · NRT / Haneda · HND</p><span>Explore Japan <span aria-hidden="true">→</span></span></div></a>
+      <a class="flight-country" href="/flights?destination=DPS#flight-search" data-flight-destination="DPS"><img src="/assets/img/bali.jpg?v=1797543964" alt="Traditional Balinese temple beside the water" width="900" height="600" loading="lazy"><div><p class="eyebrow">Discover</p><h3>Indonesia</h3><p>Bali · DPS / Jakarta · CGK</p><span>Explore Indonesia <span aria-hidden="true">→</span></span></div></a>
+      <a class="flight-country" href="/flights?destination=NAN#flight-search" data-flight-destination="NAN"><img src="/assets/img/fiji.jpg?v=1797543964" alt="Tropical coastline and turquoise water in Fiji" width="900" height="600" loading="lazy"><div><p class="eyebrow">Discover</p><h3>Fiji</h3><p>Nadi · NAN</p><span>Explore Fiji <span aria-hidden="true">→</span></span></div></a>
+     </div>
+ </div>
+</section>
+<script type="application/json" id="flightRoutes">{"routes":{"ADL":{"country":"Australia","code":"ADL","name":"Adelaide \u2014 Adelaide Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"ASP":{"country":"Australia","code":"ASP","name":"Alice Springs \u2014 Alice Springs Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"BNK":{"country":"Australia","code":"BNK","name":"Ballina \/ Byron Bay \u2014 Ballina Byron Gateway","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"BNE":{"country":"Australia","code":"BNE","name":"Brisbane \u2014 Brisbane Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"BME":{"country":"Australia","code":"BME","name":"Broome \u2014 Broome International","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"BQB":{"country":"Australia","code":"BQB","name":"Busselton \/ Margaret River \u2014 Busselton Margaret River Airport","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"CNS":{"country":"Australia","code":"CNS","name":"Cairns \u2014 Cairns Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"CBR":{"country":"Australia","code":"CBR","name":"Canberra \u2014 Canberra Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"DRW":{"country":"Australia","code":"DRW","name":"Darwin \u2014 Darwin International","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"EMD":{"country":"Australia","code":"EMD","name":"Emerald \u2014 Emerald Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"GET":{"country":"Australia","code":"GET","name":"Geraldton \u2014 Geraldton Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"GLT":{"country":"Australia","code":"GLT","name":"Gladstone \u2014 Gladstone Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"OOL":{"country":"Australia","code":"OOL","name":"Gold Coast \u2014 Gold Coast Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"HTI":{"country":"Australia","code":"HTI","name":"Hamilton Island \u2014 Great Barrier Reef Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"HVB":{"country":"Australia","code":"HVB","name":"Hervey Bay \u2014 Hervey Bay Airport","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"HBA":{"country":"Australia","code":"HBA","name":"Hobart \u2014 Hobart Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"KGI":{"country":"Australia","code":"KGI","name":"Kalgoorlie \u2014 Kalgoorlie-Boulder Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"KTA":{"country":"Australia","code":"KTA","name":"Karratha \u2014 Karratha Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"KNX":{"country":"Australia","code":"KNX","name":"Kununurra \u2014 East Kimberley Regional","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"LST":{"country":"Australia","code":"LST","name":"Launceston \u2014 Launceston Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"MKY":{"country":"Australia","code":"MKY","name":"Mackay \u2014 Mackay Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"AVV":{"country":"Australia","code":"AVV","name":"Melbourne \/ Avalon \u2014 Avalon Airport","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"MEL":{"country":"Australia","code":"MEL","name":"Melbourne \u2014 Melbourne Airport (Tullamarine)","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"ISA":{"country":"Australia","code":"ISA","name":"Mount Isa \u2014 Mount Isa Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"NTL":{"country":"Australia","code":"NTL","name":"Newcastle \u2014 Newcastle Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"ZNE":{"country":"Australia","code":"ZNE","name":"Newman \u2014 Newman Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"PER":{"country":"Australia","code":"PER","name":"Perth \u2014 Perth Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"PHE":{"country":"Australia","code":"PHE","name":"Port Hedland \u2014 Port Hedland International","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"ROK":{"country":"Australia","code":"ROK","name":"Rockhampton \u2014 Rockhampton Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed."}},"MCY":{"country":"Australia","code":"MCY","name":"Sunshine Coast \u2014 Sunshine Coast Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"SYD":{"country":"Australia","code":"SYD","name":"Sydney \u2014 Sydney Kingsford Smith","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"TSV":{"country":"Australia","code":"TSV","name":"Townsville \u2014 Townsville Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"AYQ":{"country":"Australia","code":"AYQ","name":"Uluru \u2014 Ayers Rock Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"WSI":{"country":"Australia","code":"WSI","name":"Western Sydney \u2014 Nancy-Bird Walton International","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed. Seasonal \/ schedule-dependent; confirm operating dates."}},"PPP":{"country":"Australia","code":"PPP","name":"Whitsunday Coast \/ Proserpine \u2014 Whitsunday Coast Airport","airlines":{"virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"YVR":{"country":"Canada","code":"YVR","name":"Vancouver \u2014 Vancouver International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"SCL":{"country":"Chile","code":"SCL","name":"Santiago \u2014 Arturo Merino Ben\u00edtez International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"RAR":{"country":"Cook Islands","code":"RAR","name":"Rarotonga \u2014 Rarotonga International","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"NAN":{"country":"Fiji","code":"NAN","name":"Nadi \u2014 Nadi International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"CDG":{"country":"France","code":"CDG","name":"Paris \u2014 Charles de Gaulle","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"PAR":{"country":"France","code":"PAR","name":"Paris \u2014 all airports (metro code, airport to be confirmed)","airlines":{"virgin":"Connecting partner network via Doha (Qatar Airways). Not a Virgin-operated flight to Europe. Metro code: exact airport confirmed with your quote."}},"ATH":{"country":"Greece","code":"ATH","name":"Athens \u2014 Athens International","airlines":{"virgin":"Connecting partner network via Doha (Qatar Airways). Not a Virgin-operated flight to Europe. "}},"HKG":{"country":"Hong Kong","code":"HKG","name":"Hong Kong \u2014 Hong Kong International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"BLR":{"country":"India","code":"BLR","name":"Bengaluru \u2014 Kempegowda International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed. Temporary suspension listed for 28 March\u201330 October 2027."}},"DEL":{"country":"India","code":"DEL","name":"Delhi \u2014 Indira Gandhi International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed. Seasonal \/ schedule-dependent."}},"DPS":{"country":"Indonesia","code":"DPS","name":"Bali \/ Denpasar \u2014 I Gusti Ngurah Rai International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"CGK":{"country":"Indonesia","code":"CGK","name":"Jakarta \u2014 Soekarno\u2013Hatta International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"FCO":{"country":"Italy","code":"FCO","name":"Rome \u2014 Leonardo da Vinci\u2013Fiumicino","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed. Seasonal \/ schedule-dependent."}},"ROM":{"country":"Italy","code":"ROM","name":"Rome \u2014 all airports (metro code, airport to be confirmed)","airlines":{"virgin":"Connecting partner network via Doha (Qatar Airways). Not a Virgin-operated flight to Europe. Metro code: exact airport confirmed with your quote."}},"AKJ":{"country":"Japan","code":"AKJ","name":"Asahikawa \u2014 Asahikawa Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation. Seasonal \/ schedule-dependent; confirm operating dates."}},"FUK":{"country":"Japan","code":"FUK","name":"Fukuoka \u2014 Fukuoka Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"KOJ":{"country":"Japan","code":"KOJ","name":"Kagoshima \u2014 Kagoshima Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"KCZ":{"country":"Japan","code":"KCZ","name":"Kochi \u2014 Kochi Ryoma Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"KMJ":{"country":"Japan","code":"KMJ","name":"Kumamoto \u2014 Aso Kumamoto Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"MYJ":{"country":"Japan","code":"MYJ","name":"Matsuyama \u2014 Matsuyama Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"KMI":{"country":"Japan","code":"KMI","name":"Miyazaki \u2014 Miyazaki Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"NGS":{"country":"Japan","code":"NGS","name":"Nagasaki \u2014 Nagasaki Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"NGO":{"country":"Japan","code":"NGO","name":"Nagoya \u2014 Chubu Centrair International","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"OIT":{"country":"Japan","code":"OIT","name":"Oita \u2014 Oita Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"OKA":{"country":"Japan","code":"OKA","name":"Okinawa \/ Naha \u2014 Naha Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"KIX":{"country":"Japan","code":"KIX","name":"Osaka \u2014 Kansai International","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"CTS":{"country":"Japan","code":"CTS","name":"Sapporo \u2014 New Chitose","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed. Seasonal \/ schedule-dependent.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed. Seasonal \/ schedule-dependent; confirm operating dates."}},"TAK":{"country":"Japan","code":"TAK","name":"Takamatsu \u2014 Takamatsu Airport","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"HND":{"country":"Japan","code":"HND","name":"Tokyo \u2014 Haneda","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"NRT":{"country":"Japan","code":"NRT","name":"Tokyo \u2014 Narita International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"PVG":{"country":"Mainland China","code":"PVG","name":"Shanghai \u2014 Pudong International","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"NOU":{"country":"New Caledonia","code":"NOU","name":"Noum\u00e9a \u2014 La Tontouta International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"AKL":{"country":"New Zealand","code":"AKL","name":"Auckland \u2014 Auckland Airport","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"CHC":{"country":"New Zealand","code":"CHC","name":"Christchurch \u2014 Christchurch Airport","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"DUD":{"country":"New Zealand","code":"DUD","name":"Dunedin \u2014 Dunedin Airport","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"HLZ":{"country":"New Zealand","code":"HLZ","name":"Hamilton \u2014 Hamilton Airport","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"ZQN":{"country":"New Zealand","code":"ZQN","name":"Queenstown \u2014 Queenstown Airport","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"WLG":{"country":"New Zealand","code":"WLG","name":"Wellington \u2014 Wellington Airport","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"ROR":{"country":"Palau","code":"ROR","name":"Koror \u2014 Roman Tmetuchl International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"POM":{"country":"Papua New Guinea","code":"POM","name":"Port Moresby \u2014 Jacksons International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"CEB":{"country":"Philippines","code":"CEB","name":"Cebu \u2014 Mactan\u2013Cebu International","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"MNL":{"country":"Philippines","code":"MNL","name":"Manila \u2014 Ninoy Aquino International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"DOH":{"country":"Qatar","code":"DOH","name":"Doha \u2014 Hamad International","airlines":{"virgin":"Virgin Australia service operated by Qatar Airways under a wet-lease arrangement; schedule-dependent."}},"APW":{"country":"Samoa","code":"APW","name":"Apia \u2014 Faleolo International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"SIN":{"country":"Singapore","code":"SIN","name":"Singapore \u2014 Changi","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"HIR":{"country":"Solomon Islands","code":"HIR","name":"Honiara \u2014 Honiara International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"CPT":{"country":"South Africa","code":"CPT","name":"Cape Town \u2014 Cape Town International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed. Seasonal \/ schedule-dependent; announced from 19 October 2027, subject to approval."}},"JNB":{"country":"South Africa","code":"JNB","name":"Johannesburg \u2014 O. R. Tambo International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"ICN":{"country":"South Korea","code":"ICN","name":"Seoul \u2014 Incheon International","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"CMB":{"country":"Sri Lanka","code":"CMB","name":"Colombo \u2014 Bandaranaike International","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"KHH":{"country":"Taiwan","code":"KHH","name":"Kaohsiung \u2014 Kaohsiung International","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"TPE":{"country":"Taiwan","code":"TPE","name":"Taipei \u2014 Taiwan Taoyuan International","airlines":{"jetstar":"Extended Jetstar network enquiry, not a direct Jetstar Airways Australia route. May require Jetstar Japan or another connecting carrier \/ separate booking; subject to current schedules and connection confirmation."}},"BKK":{"country":"Thailand","code":"BKK","name":"Bangkok \u2014 Suvarnabhumi","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"HKT":{"country":"Thailand","code":"HKT","name":"Phuket \u2014 Phuket International","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"DIL":{"country":"Timor-Leste","code":"DIL","name":"Dili \u2014 Presidente Nicolau Lobato International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"TBU":{"country":"Tonga","code":"TBU","name":"Nuku\u02bbalofa \u2014 Fua\u02bbamotu International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"LHR":{"country":"United Kingdom","code":"LHR","name":"London \u2014 Heathrow","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"LON":{"country":"United Kingdom","code":"LON","name":"London \u2014 all airports (metro code, airport to be confirmed)","airlines":{"virgin":"Connecting partner network via Doha (Qatar Airways). Not a Virgin-operated flight to Europe. Metro code: exact airport confirmed with your quote."}},"DFW":{"country":"United States","code":"DFW","name":"Dallas \/ Fort Worth \u2014 Dallas Fort Worth International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"HNL":{"country":"United States","code":"HNL","name":"Honolulu \u2014 Daniel K. Inouye International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"LAS":{"country":"United States","code":"LAS","name":"Las Vegas \u2014 Harry Reid International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed. Seasonal \/ schedule-dependent."}},"LAX":{"country":"United States","code":"LAX","name":"Los Angeles \u2014 Los Angeles International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"JFK":{"country":"United States","code":"JFK","name":"New York \u2014 John F. Kennedy International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed. Via Auckland; do not assume nonstop service."}},"SFO":{"country":"United States","code":"SFO","name":"San Francisco \u2014 San Francisco International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed."}},"VLI":{"country":"Vanuatu","code":"VLI","name":"Port Vila \u2014 Bauerfield International","airlines":{"qantas":"Qantas-operated network. Australian gateway and travel dates to be confirmed.","virgin":"Virgin Australia network. Australian gateway and operating carrier to be confirmed.","jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}},"SGN":{"country":"Vietnam","code":"SGN","name":"Ho Chi Minh City \u2014 Tan Son Nhat International","airlines":{"jetstar":"Jetstar network enquiry; connections may be required. Operating airline and schedule must be confirmed."}}},"airlines":{"qantas":"Qantas","virgin":"Virgin Australia","jetstar":"Jetstar Airways"}}</script>
+<script src="/assets/js/flights.js?v=1797621187" defer></script>
+</main>
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <p class="eyebrow eyebrow-light">Ready when you are</p>
+      <h2>Tell us where you want to go.<br><em>We will make it simple.</em></h2>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-gold btn-lg" href="/flights#flight-search">Request a quote</a>
+      <a class="btn btn-outline-light btn-lg" href="tel:+61000000000">Call +61 000 000 000</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,48 C240,96 420,0 720,32 C1010,63 1200,96 1440,40 L1440,90 L0,90 Z" fill="currentColor"/></svg>
+  </div>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="/assets/img/logo.png?v=1797543964" alt="Australia Brightfly Travel logo" width="64" height="64">
+      <p>Australia Brightfly Travel helps you find great holidays, cruises and flights from Australia.</p>
+      <div class="footer-details">
+        <strong>Australia Brightfly Travel</strong>
+        <span>New South Wales, Australia</span>
+        <span>ABN: 36 620 122 956</span>        <span>ACN: 620 122 956</span>        <span>Operating since 2017</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Explore</h3>
+      <a href="/packages">Holiday packages</a>
+      <a href="/cruises">Cruises</a>
+      <a href="/flights">Flight deals</a>
+      <a href="/offers">Current offers</a>
+      <a href="/quote">Get a quote</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <a href="mailto:info@brightfly.com">info@brightfly.com</a>
+      <a href="tel:+61000000000">+61 000 000 000</a>
+              <a href="https://wa.me/61000000000" target="_blank" rel="noopener">WhatsApp us</a>
+            <span class="footer-muted">Mon–Fri 9am – 6pm</span>
+      <span class="footer-muted">Sat 9am – 6pm</span>
+      <span class="footer-muted">Sun Closed</span>
+    </div>
+
+    <div class="footer-col">
+      <h3>Follow</h3>
+              <a href="https://www.facebook.com/profile.php?id=61597924552098" target="_blank" rel="noopener">Facebook</a>
+                  <a href="https://brightflytravels.com/admin/" class="footer-staff">Staff login</a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 Australia Brightfly Travel. All rights reserved.</span>
+          <span>Routes and schedules are subject to confirmation.</span>
+      </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/assets/js/site.js?v=1797543964" defer></script>
+
+<script>
+(function () {
+  document.querySelectorAll('form').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var old = f.querySelector('.preview-note');
+      if (old) { old.remove(); }
+      var n = document.createElement('p');
+      n.className = 'preview-note';
+      n.style.cssText = 'margin:1rem 0 0;padding:.85rem 1rem;border-radius:12px;background:#FFF4DC;color:#7a5a12;font-size:.9rem;line-height:1.5';
+      n.textContent = 'This is a design preview. Form submissions are switched off here — send enquiries through the live site.';
+      f.appendChild(n);
+      n.scrollIntoView({block: 'center', behavior: 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

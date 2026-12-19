@@ -1,0 +1,10 @@
+# Uploaded images only — never execute code here
+Options -Indexes -ExecCGI
+<FilesMatch "\.(php|phtml|phar|php\d|cgi|pl|py|sh|html?)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</FilesMatch>
+AddType image/jpeg .jpg .jpeg
+AddType image/png .png
+AddType image/webp .webp
