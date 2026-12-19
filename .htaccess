@@ -20,7 +20,7 @@ DirectoryIndex index.php
 </IfModule>
 
 # Block direct access to application internals
-RedirectMatch 404 ^/(inc|data|partials|views|database|pages)/.*$
+RedirectMatch 404 ^/(inc|data|partials|views|database|pages|\.wrangler)/.*$
 
 # Block repository metadata left behind by git deployment
 RedirectMatch 404 ^/\.git(/|$)

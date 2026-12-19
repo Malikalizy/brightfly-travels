@@ -10,3 +10,6 @@
 /inc/config.local.php
 *.log
 .DS_Store
+
+# Cloudflare CLI cache
+.wrangler/
