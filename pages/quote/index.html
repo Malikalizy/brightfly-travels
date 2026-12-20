@@ -15,6 +15,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v=1797544915">
 <script>document.documentElement.classList.add('js');</script>
+<style>
+.quote-route{margin:0 0 1.6rem;padding:1rem 1.2rem;background:var(--sky-100,#eef6fb);border-left:3px solid var(--gold-700,#b8860b);border-radius:12px}
+.quote-route .eyebrow{margin:0 0 .35rem}
+.quote-route-line{margin:0;font-size:1.05rem;color:var(--navy-800,#0b2545);display:flex;gap:.5rem;flex-wrap:wrap;align-items:baseline}
+.quote-route-arrow{color:var(--gold-700,#b8860b);font-weight:700}
+.quote-route-meta{margin:.35rem 0 0;font-size:.85rem;color:var(--navy-700,#13315c)}
+.quote-agent-note{margin:.9rem 0 0;font-size:.82rem;line-height:1.55;color:var(--navy-700,#13315c);background:#FFF7E6;border:1px solid #F0DCA8;border-radius:10px;padding:.75rem .9rem}
+</style>
 </head>
 <body class="page-quote">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -81,11 +89,19 @@
       
       <form id="leadForm" class="lead-form" action="#" method="post" novalidate>
         <input type="hidden" name="csrf" value="515f040d142d81cea669f18bbadb3639ad873ef6b7545f4e19a338800b2a9153">        <input type="hidden" name="type" value="quote">
+        <input type="hidden" name="origin_label" value="">
+        <input type="hidden" name="destination_label" value="">
+        <input type="hidden" name="airline_label" value="">
         <input type="hidden" name="form_started" value="1797716174">
         <div class="hp-field" aria-hidden="true">
           <label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label>
         </div>
 
+        <div class="quote-route" id="quoteRoute" hidden>
+          <p class="eyebrow">Your selected route</p>
+          <p class="quote-route-line"><strong id="quoteRouteFrom"></strong><span class="quote-route-arrow">→</span><strong id="quoteRouteTo"></strong></p>
+          <p class="quote-route-meta" id="quoteRouteAirline"></p>
+        </div>
         <div class="field-grid">
           <label class="field">
             <span>Full name <em>*</em></span>
@@ -164,6 +180,7 @@
           <span>I agree to be contacted about this enquiry and accept the privacy terms.</span>
         </label>
 
+        <p class="quote-agent-note">Once you send this, a BrightFly travel agent will contact you to confirm availability, your final price and any discount that applies to your booking.</p>
         <button class="btn btn-gold btn-lg btn-block" type="submit" data-submit>
           Send my request
           <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -260,7 +277,7 @@
 <script src="/assets/js/site.js?v=1797543964" defer></script>
 
 
-<script src="/assets/js/config.js"></script>
-<script src="/assets/js/lead-form.js"></script>
+<script src="/assets/js/config.js?v=1"></script>
+<script src="/assets/js/lead-form.js?v=1"></script>
 </body>
 </html>

@@ -100,7 +100,28 @@
     link.addEventListener('click', event => {
       event.preventDefault();
       airline.value = '';
-      fillDestinations('');
+      const searchForm = document.getElementById('flightSearch');
+  if (searchForm) {
+    searchForm.addEventListener('submit', () => {
+      const label = select => select && select.selectedOptions[0]
+        ? select.selectedOptions[0].textContent.trim() : '';
+      const remember = (name, value) => {
+        let field = searchForm.querySelector(`input[name="${name}"]`);
+        if (!field) {
+          field = document.createElement('input');
+          field.type = 'hidden';
+          field.name = name;
+          searchForm.appendChild(field);
+        }
+        field.value = value;
+      };
+      remember('origin_label', label(origin));
+      remember('destination_label', label(destination));
+      remember('airline_label', label(airline));
+    });
+  }
+
+  fillDestinations('');
       destination.value = link.dataset.flightDestination;
       fillAirlines(destination.value);
       updateStatus();

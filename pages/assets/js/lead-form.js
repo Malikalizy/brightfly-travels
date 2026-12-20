@@ -20,6 +20,29 @@
     }
   });
 
+  var routeFrom = params.get('origin_label') || '';
+  var routeTo = params.get('destination_label') || '';
+  var routeAirline = params.get('airline_label') || '';
+  if (form) {
+    [['origin_label', routeFrom], ['destination_label', routeTo], ['airline_label', routeAirline]].forEach(function (pair) {
+      var field = form.querySelector('[name="' + pair[0] + '"]');
+      if (field) { field.value = pair[1]; }
+    });
+    var panel = document.getElementById('quoteRoute');
+    if (panel && (routeFrom || routeTo)) {
+      var fromEl = document.getElementById('quoteRouteFrom');
+      var toEl = document.getElementById('quoteRouteTo');
+      var airEl = document.getElementById('quoteRouteAirline');
+      if (fromEl) { fromEl.textContent = routeFrom || 'Your departure'; }
+      if (toEl) { toEl.textContent = routeTo || 'Your destination'; }
+      if (airEl) {
+        if (routeAirline) { airEl.textContent = 'Airline: ' + routeAirline; }
+        else { airEl.remove(); }
+      }
+      panel.hidden = false;
+    }
+  }
+
   if (!form) { return; }
 
   var note = function (message, tone) {
