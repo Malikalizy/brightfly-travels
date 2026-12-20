@@ -21,6 +21,7 @@
 .quote-route-line{margin:0;font-size:1.05rem;color:var(--navy-800,#0b2545);display:flex;gap:.5rem;flex-wrap:wrap;align-items:baseline}
 .quote-route-arrow{color:var(--gold-700,#b8860b);font-weight:700}
 .quote-route-meta{margin:.35rem 0 0;font-size:.85rem;color:var(--navy-700,#13315c)}
+.quote-route[hidden],.field[hidden]{display:none !important}
 .quote-agent-note{margin:.9rem 0 0;font-size:.82rem;line-height:1.55;color:var(--navy-700,#13315c);background:#FFF7E6;border:1px solid #F0DCA8;border-radius:10px;padding:.75rem .9rem}
 </style>
 </head>
@@ -92,20 +93,21 @@
         <input type="hidden" name="origin_label" value="">
         <input type="hidden" name="destination_label" value="">
         <input type="hidden" name="airline_label" value="">
+        <input type="hidden" name="offer" value="">
         <input type="hidden" name="form_started" value="1797716174">
         <div class="hp-field" aria-hidden="true">
           <label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label>
         </div>
 
         <div class="quote-route" id="quoteRoute" hidden>
-          <p class="eyebrow">Your selected route</p>
+          <p class="eyebrow">Your selection</p>
           <p class="quote-route-line"><strong id="quoteRouteFrom"></strong><span class="quote-route-arrow">→</span><strong id="quoteRouteTo"></strong></p>
           <p class="quote-route-meta" id="quoteRouteAirline"></p>
         </div>
         <div class="field-grid">
           <label class="field">
             <span>Full name <em>*</em></span>
-            <input type="text" name="name" required autocomplete="name" placeholder="e.g. Sarah Khan">
+            <input type="text" name="name" required autocomplete="name" placeholder="e.g. Emily Thompson">
           </label>
           <label class="field">
             <span>Email <em>*</em></span>
@@ -130,7 +132,7 @@
               <option value="Flight Only">Flight only</option>
             </select>
           </label>
-          <label class="field">
+          <label class="field" id="destinationField">
             <span>Destination</span>
             <select name="destination">
               <option value="">Not sure yet</option>
@@ -158,17 +160,6 @@
             <input type="number" name="travellers" min="1" max="30" value="2" inputmode="numeric">
           </label>
         </div>
-
-        <label class="field">
-          <span>Budget per person</span>
-          <select name="budget">
-            <option value="Under $1,000">Under $1,000</option>
-            <option value="$1,000 – $2,000" selected>$1,000 – $2,000</option>
-            <option value="$2,000 – $3,500">$2,000 – $3,500</option>
-            <option value="$3,500+">$3,500+</option>
-            <option value="Not sure yet">Not sure yet</option>
-          </select>
-        </label>
 
         <label class="field">
           <span>Anything else we should know?</span>
@@ -278,6 +269,6 @@
 
 
 <script src="/assets/js/config.js?v=1"></script>
-<script src="/assets/js/lead-form.js?v=1"></script>
+<script src="/assets/js/lead-form.js?v=3"></script>
 </body>
 </html>

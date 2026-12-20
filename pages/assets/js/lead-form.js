@@ -3,40 +3,77 @@
 
   var form = document.querySelector('form[action="#"]');
   var started = Date.now();
-
-  /* Hero search posts a GET to /quote; carry the choices into the form. */
   var params = new URLSearchParams(window.location.search);
-  ['destination', 'trip', 'trip_type', 'travel_date'].forEach(function (key) {
-    var value = params.get(key);
-    if (!value || !form) { return; }
-    var field = form.querySelector('[name="' + key + '"]') || form.querySelector('[name="' + (key === 'trip' ? 'trip_type' : key) + '"]');
-    if (!field) { return; }
+
+  var TRIP_MAP = {
+    holiday: 'Holiday Package',
+    package: 'Holiday Package',
+    'holiday package': 'Holiday Package',
+    cruise: 'Cruise',
+    cruises: 'Cruise',
+    flight: 'Flight Only',
+    flights: 'Flight Only',
+    'flight only': 'Flight Only'
+  };
+
+  function setField(name, value) {
+    if (!form || !value) { return null; }
+    var field = form.querySelector('[name="' + name + '"]');
+    if (!field) { return null; }
     if (field.tagName === 'SELECT') {
-      Array.prototype.forEach.call(field.options, function (o) {
-        if (o.value === value) { field.value = value; }
+      var wanted = String(value).toLowerCase();
+      if (name === 'trip_type' && TRIP_MAP[wanted]) { wanted = TRIP_MAP[wanted].toLowerCase(); }
+      Array.prototype.forEach.call(field.options, function (option) {
+        if (option.value.toLowerCase() === wanted) { field.value = option.value; }
       });
     } else {
       field.value = value;
     }
-  });
+    return field;
+  }
 
-  var routeFrom = params.get('origin_label') || '';
-  var routeTo = params.get('destination_label') || '';
-  var routeAirline = params.get('airline_label') || '';
+  var trip = params.get('trip') || params.get('trip_type');
+  if (trip) { setField('trip_type', trip); }
+  setField('travel_date', params.get('travel_date'));
+  setField('offer', params.get('offer'));
+
+  var from = params.get('origin_label') || '';
+  var to = params.get('destination_label') || params.get('destination') || '';
+  var airline = params.get('airline_label') || '';
+
+  setField('origin_label', from);
+  setField('destination_label', to);
+  setField('airline_label', airline);
+  if (params.get('destination')) { setField('destination', params.get('destination')); }
+
+  /* The route is already known, so do not ask for it twice. */
+  if (to) {
+    var destinationField = document.getElementById('destinationField');
+    if (destinationField) {
+      destinationField.hidden = true;
+      destinationField.style.display = 'none';
+    }
+  }
+
   if (form) {
-    [['origin_label', routeFrom], ['destination_label', routeTo], ['airline_label', routeAirline]].forEach(function (pair) {
-      var field = form.querySelector('[name="' + pair[0] + '"]');
-      if (field) { field.value = pair[1]; }
-    });
     var panel = document.getElementById('quoteRoute');
-    if (panel && (routeFrom || routeTo)) {
+    if (panel && (from || to)) {
       var fromEl = document.getElementById('quoteRouteFrom');
       var toEl = document.getElementById('quoteRouteTo');
+      var arrow = panel.querySelector('.quote-route-arrow');
       var airEl = document.getElementById('quoteRouteAirline');
-      if (fromEl) { fromEl.textContent = routeFrom || 'Your departure'; }
-      if (toEl) { toEl.textContent = routeTo || 'Your destination'; }
+
+      if (fromEl) {
+        fromEl.textContent = from;
+        fromEl.hidden = !from;
+      }
+      if (arrow) { arrow.hidden = !(from && to); }
+      if (toEl) {
+        toEl.textContent = to;
+        toEl.hidden = !to;
+      }
       if (airEl) {
-        if (routeAirline) { airEl.textContent = 'Airline: ' + routeAirline; }
+        if (airline) { airEl.textContent = 'Airline: ' + airline; }
         else { airEl.remove(); }
       }
       panel.hidden = false;

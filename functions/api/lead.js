@@ -37,13 +37,15 @@ export async function onRequestPost({ request }) {
   }
 
   const from = text(body.origin_label, 120);
-  const to = text(body.destination_label, 120);
+  const to = text(body.destination_label, 120) || text(body.destination, 120);
   const airline = text(body.airline_label, 120);
 
   // The leads table has no origin/airline columns, so the route travels as a
   // single "from → to" destination value and the airline rides in the message.
-  const route = from && to ? `${from} \u2192 ${to}` : text(body.destination, 120);
+  const route = from && to ? `${from} \u2192 ${to}` : (to || from);
+  const offer = text(body.offer, 200);
   const message = [
+    offer ? `Offer: ${offer}` : '',
     airline ? `Airline: ${airline}` : '',
     text(body.message, 4000)
   ].filter(Boolean).join('\n');
