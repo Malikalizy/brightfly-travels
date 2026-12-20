@@ -15,6 +15,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v=1797544915">
 <script>document.documentElement.classList.add('js');</script>
+<style>
+.flight-campaign{padding-top:0}
+.flight-campaign-card{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:2.6rem 2.8rem;border-radius:22px;background:radial-gradient(700px 240px at 85% -30%,rgba(212,175,55,.35),transparent 70%),linear-gradient(135deg,#06182f,#0b2545 55%,#13315c);color:#fff;box-shadow:0 24px 60px rgba(11,37,69,.28)}
+.flight-campaign-copy h2{color:#fff;font-size:clamp(1.8rem,3.2vw,2.6rem);margin:.4rem 0 .8rem}
+.flight-campaign-copy p{color:rgba(255,255,255,.85);max-width:46ch}
+.flight-campaign .eyebrow{color:#f6e27a}
+.flight-campaign-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.4rem 0 .9rem}
+.flight-campaign-note{font-size:.8rem;color:rgba(255,255,255,.7);margin:0}
+.flight-campaign-seal{flex:0 0 auto;width:150px;height:150px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#f8e79b,#d4af37 50%,#b8860b);color:#2a1d00;box-shadow:0 12px 30px rgba(212,175,55,.4),inset 0 1px 0 rgba(255,255,255,.6);transform:rotate(-6deg)}
+.flight-campaign-seal strong{font-size:2.4rem;line-height:1;font-weight:800}
+.flight-campaign-seal-small{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700}
+@media (max-width:820px){.flight-campaign-card{flex-direction:column;text-align:center;padding:2rem 1.4rem}.flight-campaign-copy p{margin-left:auto;margin-right:auto}.flight-campaign-actions{justify-content:center}.flight-campaign-seal{width:120px;height:120px}.flight-campaign-seal strong{font-size:1.9rem}}
+</style>
 </head>
 <body class="page-home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -80,10 +93,8 @@
       <p class="hero-sub reveal" data-delay="2">Handpicked holidays, cruises and flight deals from Australia — planned by real people who answer the phone.</p>
 
       <div class="hero-actions reveal" data-delay="3">
-        <a class="btn btn-gold btn-lg" href="/packages">Explore packages</a>
-        <a class="btn btn-glass btn-lg" href="/offers">
-          <span class="pulse-dot"></span> See current offers
-        </a>
+        <a class="btn btn-gold btn-lg" href="/flights#flight-search">Search flights — up to 30% off</a>
+        <a class="btn btn-glass btn-lg" href="/packages">Explore packages</a>
       </div>
 
       <dl class="hero-stats reveal" data-delay="4">
@@ -169,6 +180,28 @@
             <span class="ticker-item"><span class="ticker-dot"></span><strong>No booking fees</strong>Talk to a real travel planner</span>
       </div>
 </div>
+
+<section class="section flight-campaign" id="flights" aria-labelledby="flight-campaign-title">
+  <div class="container">
+    <div class="flight-campaign-card">
+      <div class="flight-campaign-copy">
+        <p class="eyebrow">This season's main offer</p>
+        <h2 id="flight-campaign-title">Fly further for less.</h2>
+        <p>Up to 30% off selected international fares from Australia. Pick your route and airline, and our team confirms the best available price for your dates.</p>
+        <div class="flight-campaign-actions">
+          <a class="btn btn-gold" href="/flights#flight-search">Search flights</a>
+          <a class="btn btn-glass" href="/quote?trip=Flight%20Only">Get a quote</a>
+        </div>
+        <p class="flight-campaign-note">A representative calls you to confirm your pricing and the discount that applies.</p>
+      </div>
+      <div class="flight-campaign-seal" aria-hidden="true">
+        <span class="flight-campaign-seal-small">Up to</span>
+        <strong>30%</strong>
+        <span class="flight-campaign-seal-small">off</span>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="section" id="packages">
   <div class="container">
