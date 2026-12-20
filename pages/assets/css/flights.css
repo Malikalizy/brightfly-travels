@@ -58,11 +58,52 @@
 }
 
 /* Limited-time offer band */
-.flight-promo { background: linear-gradient(135deg, var(--navy-800) 0%, var(--navy-700) 100%); padding: 1.1rem 0 3.4rem; }
-.flight-promo-inner { display: flex; align-items: center; justify-content: center; gap: 1.1rem; flex-wrap: wrap; text-align: center; }
-.flight-promo-badge { background: var(--gold-700); color: #fff; font-weight: 700; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; padding: .45rem .95rem; border-radius: 999px; white-space: nowrap; }
-.flight-promo-copy { color: #fff; margin: 0; font-size: .92rem; opacity: .92; }
-.flight-promo .btn { padding: .55rem 1.2rem; }
+.flight-promo {
+  position: relative;
+  overflow: hidden;
+  padding: 1.5rem 0 3.8rem;
+  border-top: 1px solid rgba(212,175,55,.45);
+  border-bottom: 1px solid rgba(212,175,55,.2);
+  background:
+    radial-gradient(900px 220px at 50% -30%, rgba(212,175,55,.32), transparent 70%),
+    linear-gradient(135deg, #06182f 0%, var(--navy-800) 55%, var(--navy-700) 100%);
+}
+.flight-promo::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.09) 48%, transparent 62%);
+  transform: translateX(-120%);
+  animation: flight-promo-sheen 7s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes flight-promo-sheen {
+  0%, 100% { transform: translateX(-120%); }
+  50% { transform: translateX(120%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flight-promo::after { animation: none; }
+}
+.flight-promo-inner {
+  position: relative; z-index: 1;
+  display: flex; align-items: center; justify-content: center;
+  gap: 1.2rem; flex-wrap: wrap; text-align: center;
+}
+.flight-promo-badge {
+  display: inline-flex; align-items: center; gap: .5rem;
+  background: linear-gradient(135deg, #f8e79b 0%, #d4af37 48%, #b8860b 100%);
+  color: #2a1d00;
+  font-weight: 800; font-size: .8rem; letter-spacing: .09em; text-transform: uppercase;
+  padding: .55rem 1.15rem; border-radius: 999px; white-space: nowrap;
+  box-shadow: 0 8px 22px rgba(212,175,55,.35), inset 0 1px 0 rgba(255,255,255,.65);
+}
+.flight-promo-spark { font-size: .85rem; line-height: 1; }
+.flight-promo-copy { color: #fff; margin: 0; font-size: .95rem; letter-spacing: .01em; }
+.flight-promo .btn { padding: .6rem 1.35rem; box-shadow: 0 8px 20px rgba(212,175,55,.28); }
+.flight-promo-note {
+  flex-basis: 100%; margin: .2rem 0 0;
+  color: rgba(255,255,255,.72); font-size: .78rem; letter-spacing: .01em;
+}
+.flight-disclaimer strong { color: var(--navy-800); font-weight: 600; }
 
 /* From now lists every gateway, so give it more room */
 .flight-selector-grid { grid-template-columns: 1fr 1.5fr 1fr; }
